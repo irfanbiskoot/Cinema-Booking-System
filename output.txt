@@ -1,0 +1,60 @@
+--- Ticket #1 ---
+Name : ali bin talib
+Age : 25
+Gender : Male
+Customer Status : Student
+Movie Genre : A
+Amount of Ticket : 4
+Ticket Price : RM83.34
+Location of Movie : Location is not available to choose from
+Time of Watching : 15.0 PM
+
+--- Ticket #2 ---
+Name : siti aminah
+Age : 30
+Gender : Female
+Customer Status : Regular
+Movie Genre : H
+Amount of Ticket : 2
+Ticket Price : RM49.67
+Location of Movie : Location is not available to choose from
+Time of Watching : 14.3 PM
+
+--- Ticket #3 ---
+Name : ahmad ibrahim
+Age : 19
+Gender : Male
+Customer Status : Student
+Movie Genre : R
+Amount of Ticket : 3
+Ticket Price : RM57.13
+Location of Movie : Location is not available to choose from
+Time of Watching : 20.0 PM
+
+
+
+******************************************
+*           BOOKING SUMMARY              *
+******************************************
+  Total Bookings: 3
+******************************************
+
+--- CUSTOMER TYPE BREAKDOWN ---
+Student Customers: 2
+  Total Revenue: RM140.47
+  Average per Student: RM70.24
+
+Regular Customers: 1
+  Total Revenue: RM49.67
+  Average per Customer: RM49.67
+
+--- TOTAL REVENUE ---
+Total Revenue from All Bookings: RM190.14
+
+--- GENRE PREFERENCES ---
+Action Movies: 1 booking(s)
+Horror Movies: 1 booking(s)
+Romance Movies: 1 booking(s)
+
+Most Popular Genre: Action (1 booking(s))
+******************************************
